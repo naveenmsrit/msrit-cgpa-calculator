@@ -1,0 +1,111 @@
+:root {
+  --msrit-blue: #003366;
+  --msrit-gold: #f4b400;
+  --bg: #f5f7fa;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* Background sketch */
+  background-image: url("./bg-sketch.png");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+
+  /* Make it VERY light */
+  background-color: #f5f7fa;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.card {
+  width: 900px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  color: var(--msrit-blue);
+}
+
+.header img {
+  height: 55px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: var(--msrit-blue);
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.add-btn {
+  margin-top: 15px;
+  background: none;
+  border: none;
+  color: var(--msrit-blue);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.calc-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: var(--msrit-gold);
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.results {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  background: #eef3ff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.result-box {
+  text-align: center;
+  flex: 1;
+}
+
+.result-box h3 {
+  margin-bottom: 5px;
+  color: var(--msrit-blue);
+}
+
+.result-box p {
+  font-size: 22px;
+  font-weight: bold;
+}
